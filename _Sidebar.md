@@ -5,6 +5,7 @@
 ### Europe
 
 * [[Croatia]]
+* [[Sweden]]
 
 ### Wiki information
 
