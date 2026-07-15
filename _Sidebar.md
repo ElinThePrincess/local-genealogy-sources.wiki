@@ -7,21 +7,30 @@
 * [[Croatia]]
 * [[Sweden]]
 
-### Wiki information
+### North America
+
+* [[United States]]
+
+### Wiki Information
 
 * [[Contributing]]
 
 ---
 
-### Resource types
+### Resource Types
 
+* 🏛️ Archives & Records
+* 📜 Civil Records
+* ⛪ Church Records
 * 🪦 Cemeteries
 * ⚰️ Obituaries
-* 📜 Civil records
-* ⛪ Church records
+* 👥 Population Registers & Census
+* 🚢 Migration & Immigration
+* 🗺️ Maps & Gazetteers
 * 📰 Newspapers
-* 📚 Books
-* 🏛️ Archives
-* 🗺️ Maps
+* 📚 Libraries & Books
 * 📷 Photographs
-* 👥 Population records
+* ⚔️ Military Records
+* ⚖️ Court & Probate Records
+* 🧬 DNA
+* 🗃️ Other Resources
