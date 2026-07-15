@@ -19,6 +19,7 @@ Lesser-known online genealogy resources for Sweden.
 
 ## 🪦 Cemeteries
 
+- 🟢 [Agrando Webbkarta](#agrando-webbkarta)
 - 🟢 [Gravar.se](#gravarse)
 - 🟢 [SvenskaGravar](#svenskagravar)
 
@@ -33,7 +34,6 @@ Lesser-known online genealogy resources for Sweden.
 ## 🗺️ Maps
 
 - 🟢 [Lantmäteriet Historical Maps](#lantmäteriet-historical-maps)
-- 🟢 [Agrando Webbkarta](#agrando-webbkarta)
 
 ---
 
@@ -95,6 +95,24 @@ A commercial genealogy service with high-quality colour scans of Swedish records
 - Court records
 - Military records
 - Indexed searches
+
+---
+
+## Agrando Webbkarta
+
+🟢 **Free**
+
+**Links**
+
+[Visit Agrando Webbkarta](https://webbkarta.agrando.se/)
+
+**Description**
+
+An interactive map service useful for locating Swedish farms, villages, and properties.
+
+**Useful for**
+
+- Finding exact grave location
 
 ---
 
@@ -205,25 +223,3 @@ A free collection of historical Swedish maps dating back to the 1600s.
 - Historical property boundaries
 - Old place names
 - Survey documents
-
----
-
-## Agrando Webbkarta
-
-🟢 **Free**
-
-**Links**
-
-[Visit Agrando Webbkarta](https://webbkarta.agrando.se/)
-
-**Description**
-
-An interactive map service useful for locating Swedish farms, villages, and properties.
-
-**Useful for**
-
-- Farms
-- Villages
-- Properties
-- Modern map searches
-- Historical place names
