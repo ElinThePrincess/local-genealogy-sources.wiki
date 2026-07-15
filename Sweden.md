@@ -1,16 +1,78 @@
-<html><head></head><body><h1>🪦 SvenskaGravar</h1><p><strong>Website:</strong><br><a href="https://www.svenskagravar.se/">https://www.svenskagravar.se/</a></p><p><strong>Categories:</strong> 🪦 Cemetery and burial records</p><p>SvenskaGravar is a free Swedish cemetery database containing information about graves and people buried at participating cemeteries throughout Sweden.</p><h2>Useful for</h2><ul><li><p>Finding a person's burial place</p></li><li><p>Identifying the cemetery and parish</p></li><li><p>Finding grave numbers</p></li><li><p>Finding people buried in the same grave</p></li><li><p>Viewing cemetery maps when available</p></li><li><p>Checking birth, death, and burial dates</p></li></ul><h2>Notes</h2><ul><li><p>Coverage depends on the participating cemetery authorities.</p></li><li><p>Not every Swedish cemetery is included.</p></li><li><p>Some records contain only a year rather than a complete date.</p></li><li><p>Cemetery maps are available for some, but not all, burial places.</p></li><li><p>Grave photographs are generally not included.</p></li></ul><h2>Search tips</h2><p>Try searching with:</p><ul><li><p>Full name</p></li><li><p>Surname only</p></li><li><p>Birth year</p></li><li><p>Death year</p></li><li><p>Cemetery authority</p></li></ul><p>Search both <strong>SvenskaGravar</strong> and <strong>Gravar.se</strong>, since the two services have different cemetery coverage.</p><hr><h1>📜 ArkivDigital</h1><p><strong>Swedish:</strong><br><a href="https://www.arkivdigital.se/">https://www.arkivdigital.se/</a></p><p><strong>English:</strong><br><a href="https://www.arkivdigital.net/">https://www.arkivdigital.net/</a></p><p><strong>Searchable registers:</strong><br><a href="https://www.arkivdigital.net/registers">https://www.arkivdigital.net/registers</a></p><p><strong>Categories:</strong> 📜 Historical records · ⛪ Church records · 👥 Population records · 🏛️ Archives</p><p>ArkivDigital is a commercial Swedish genealogy service containing newly photographed colour images of Swedish church records and many other historical documents.</p><p>It also provides extensive searchable name indexes.</p><h2>Useful for</h2><ul><li><p>Birth and baptism records</p></li><li><p>Marriage records</p></li><li><p>Death and burial records</p></li><li><p>Household examination books</p></li><li><p>Congregation books</p></li><li><p>Moving-in and moving-out records</p></li><li><p>Estate inventories</p></li><li><p>Court records</p></li><li><p>Military records</p></li><li><p>Tax records</p></li><li><p>Population registers</p></li><li><p>Emigration records</p></li><li><p>Aerial photographs and other specialised collections</p></li></ul><h2>Indexed searching</h2><p>ArkivDigital's registers can be searched using information such as:</p><ul><li><p>Name</p></li><li><p>Birth date</p></li><li><p>Birthplace</p></li><li><p>Residence</p></li><li><p>Parish</p></li><li><p>County</p></li><li><p>Household members</p></li></ul><p>Search results often link directly to an image of the original record.</p><h2>Access</h2><p>ArkivDigital normally requires a paid subscription.</p><p>Some libraries, archives, genealogy societies, and research centres provide access from their public computers.</p><h2>Notes</h2><p>ArkivDigital and Riksarkivet often contain images of the same church books. However, ArkivDigital's images are generally newer colour photographs, while Riksarkivet is free.</p><p>It can therefore be useful to:</p><ol><li><p>Find the record in Riksarkivet.</p></li><li><p>Check whether ArkivDigital has a clearer image.</p></li><li><p>Use ArkivDigital's indexes to locate difficult-to-find people.</p></li><li><p>Verify the indexed information against the original record.</p></li></ol><hr><h1>🗺️ Lantmäteriet Historical Maps</h1><p><strong>Map service:</strong><br><a href="https://historiskakartor.lantmateriet.se/">https://historiskakartor.lantmateriet.se/</a></p><p><strong>English information:</strong><br><a href="https://www.lantmateriet.se/en/maps/historical-maps/">https://www.lantmateriet.se/en/maps/historical-maps/</a></p><p><strong>Categories:</strong> 🗺️ Historical maps · 🏠 Properties · 🏛️ Historical documents</p><p>Lantmäteriet, the Swedish mapping and land-registration authority, provides free access to more than one million historical maps. Some maps date back to 1628.</p><h2>Useful for</h2><ul><li><p>Locating ancestral farms</p></li><li><p>Finding crofts and cottages</p></li><li><p>Researching villages and estates</p></li><li><p>Identifying historical property boundaries</p></li><li><p>Finding old place names</p></li><li><p>Understanding land divisions</p></li><li><p>Following changes to a property</p></li><li><p>Locating buildings that no longer exist</p></li></ul><h2>Types of material</h2><p>The collections include:</p><ul><li><p>Cadastral maps</p></li><li><p>Land-reform maps</p></li><li><p>Property maps</p></li><li><p>Village maps</p></li><li><p>Survey documents</p></li><li><p>Written descriptions connected to maps</p></li><li><p>Historical administrative maps</p></li></ul><h2>Important Swedish map terms</h2>
-Swedish term | English meaning
--- | --
-Gård | Farm or estate
-Torp | Croft or small tenant farm
-By | Village
-Hemman | Taxed farm unit
-Socken | Historical parish
-Skifte | Land redistribution
-Laga skifte | Legal land consolidation
-Storskifte | Great land consolidation
-Enskifte | Single-farm consolidation
-Ägomätning | Land survey
-Förrättning | Cadastral procedure
+# Sweden 🇸🇪
 
-<h2>Search tips</h2><p>Search using:</p><ul><li><p>Parish</p></li><li><p>Village</p></li><li><p>Farm name</p></li><li><p>Property designation</p></li><li><p>County</p></li><li><p>Municipality</p></li><li><p>Cadastral act reference</p></li></ul><p>The spelling of a farm or village may have changed. Try several historical spellings.</p><hr><h1>👥 Rotemansarkivet</h1><p><strong>Website:</strong><br><a href="https://sok.stadsarkivet.stockholm.se/?id=4245&amp;template=view_post">https://sok.stadsarkivet.stockholm.se/?id=4245&amp;template=view_post</a></p><p><strong>Categories:</strong> 👥 Population records · 🏛️ Stockholm archives</p><p>Rotemansarkivet is a population register for Stockholm covering the period <strong>1878–1926</strong>.</p><p>The register was created because Stockholm's rapidly growing population became difficult to track using the ordinary parish-registration system.</p><h2>Useful for</h2><ul><li><p>Finding people who lived in Stockholm</p></li><li><p>Following changes of address</p></li><li><p>Identifying family members in the same household</p></li><li><p>Finding occupations</p></li><li><p>Tracking movement into and out of Stockholm</p></li><li><p>Finding birthplaces and birth dates</p></li><li><p>Locating the city district where someone lived</p></li></ul><h2>Searchable information may include</h2><ul><li><p>Name</p></li><li><p>Birth date</p></li><li><p>Birthplace</p></li><li><p>Occupation</p></li><li><p>Address</p></li><li><p>Household members</p></li><li><p>Previous residence</p></li><li><p>New residence</p></li><li><p>Dates of relocation</p></li><li><p>Marital status</p></li></ul><h2>Online coverage</h2><p>The complete Rotemansarkivet contains approximately 6.3 million records covering Stockholm from 1878 to 1926.</p><p>However, only parts of the register are searchable freely through the public website. The online material primarily includes people who lived in:</p><ul><li><p>Södermalm</p></li><li><p>Gamla Stan</p></li><li><p>Kungsholmen</p></li><li><p>Parts of Norrmalm</p></li><li><p>Parts of Östermalm</p></li></ul><p>The complete database can be accessed at computers in the Stockholm City Archives reading rooms. It is also available through some commercial genealogy services.</p><h2>Search tips</h2><ul><li><p>Avoid entering too many details at once.</p></li><li><p>Try surname only.</p></li><li><p>Try alternative spellings.</p></li><li><p>Search by birth date when the surname is common.</p></li><li><p>Remember that addresses and district boundaries changed over time.</p></li></ul><hr><h1>🚢 EmiWeb</h1><p><strong>Website:</strong><br><a href="https://www.emiweb.se/">https://www.emiweb.se/</a></p><p><strong>Categories:</strong> 🚢 Emigration and immigration · 👥 Migration records</p><p>EmiWeb is a Scandinavian migration database containing records relating to emigrants, immigrants, and migration between Sweden and other countries.</p><p>The earlier <strong>Emibas</strong> database is now included within EmiWeb.</p><h2>Useful for</h2><ul><li><p>Finding Swedish emigrants</p></li><li><p>Researching migration to North America</p></li><li><p>Identifying the parish a person emigrated from</p></li><li><p>Finding emigration dates</p></li><li><p>Searching passenger and port records</p></li><li><p>Researching immigrants arriving in Sweden</p></li><li><p>Finding returning emigrants</p></li><li><p>Connecting Swedish and North American records</p></li></ul><h2>Collections may include</h2><ul><li><p>Emigrants recorded in Swedish church books</p></li><li><p>Emibas records</p></li><li><p>Passenger lists</p></li><li><p>Swedish port-police records</p></li><li><p>Immigration records</p></li><li><p>Scandinavian migration databases</p></li><li><p>Records supplied by regional archives and genealogy organisations</p></li></ul><h2>Typical information</h2><p>A record may include:</p><ul><li><p>Name</p></li><li><p>Birth date</p></li><li><p>Birthplace</p></li><li><p>Residence</p></li><li><p>Occupation</p></li><li><p>Parish</p></li><li><p>Emigration date</p></li><li><p>Departure port</p></li><li><p>Destination</p></li><li><p>Source reference</p></li></ul><h2>Access</h2><p>EmiWeb generally requires a paid subscription.</p><p>Access may also be available through:</p><ul><li><p>Swedish archives</p></li><li><p>Genealogy societies</p></li><li><p>Libraries</p></li><li><p>The Swedish Emigrant Institute</p></li><li><p>Migration research centres</p></li></ul><h2>Search tips</h2><p>Try searching with:</p><ul><li><p>Swedish name spelling</p></li><li><p>Americanised name spelling</p></li><li><p>Birth date</p></li><li><p>Birth parish</p></li><li><p>Destination</p></li><li><p>Approximate emigration year</p></li></ul><p>Always verify an indexed EmiWeb result against the original church book, passenger list, or archival source when possible.</p><hr><h1>Suggested Swedish research workflow</h1><ol><li><p>Search <strong>Gravar.se</strong> and <strong>SvenskaGravar</strong> for the person's burial place.</p></li><li><p>Use <strong>Riksarkivet</strong> to locate free church and population records.</p></li><li><p>Use <strong>ArkivDigital</strong> when you need indexed searches or clearer colour images.</p></li><li><p>Use <strong>Rotemansarkivet</strong> for people living in Stockholm between 1878 and 1926.</p></li><li><p>Search <strong>EmiWeb</strong> when a person emigrated or immigrated.</p></li><li><p>Use <strong>Agrando Webbkarta</strong> and <strong>Lantmäteriet Historical Maps</strong> to locate farms, villages, and properties.</p></li><li><p>Verify indexed results against images of the original records.</p></li></ol></body></html>
+Lesser-known online genealogy resources for Sweden.
+
+---
+
+## 🏛️ Archives & Records
+
+* [[Riksarkivet](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#riksarkivet-swedish-national-archives)](#riksarkivet-swedish-national-archives)
+* [[ArkivDigital](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#arkivdigital)](#arkivdigital)
+
+## 🪦 Cemeteries
+
+* [[Gravar.se](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#gravarse)](#gravarse)
+* [[SvenskaGravar](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#svenskagravar)](#svenskagravar)
+
+## 👥 Population Registers
+
+* [[Rotemansarkivet](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#rotemansarkivet)](#rotemansarkivet)
+
+## 🚢 Migration
+
+* [[EmiWeb](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#emiweb)](#emiweb)
+
+## 🗺️ Maps
+
+* [[Lantmäteriet Historical Maps](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#lantm%C3%A4teriet-historical-maps)](#lantmäteriet-historical-maps)
+* [[Agrando Webbkarta](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#agrando-webbkarta)](#agrando-webbkarta)
+
+## 📰 Newspapers
+
+*No resources added yet.*
+
+## 📚 Libraries & Books
+
+*No resources added yet.*
+
+## 📷 Photographs
+
+*No resources added yet.*
+
+## 🧬 DNA
+
+*No resources added yet.*
+
+---
+
+# Riksarkivet (Swedish National Archives)
+
+...
+
+# ArkivDigital
+
+...
+
+# Gravar.se
+
+...
+
+# SvenskaGravar
+
+...
+
+# Rotemansarkivet
+
+...
+
+# EmiWeb
+
+...
+
+# Lantmäteriet Historical Maps
+
+...
+
+# Agrando Webbkarta
+
+...
