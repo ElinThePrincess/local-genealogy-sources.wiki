@@ -1,15 +1,149 @@
-<html><head></head><body><h1>Local Genealogy Sources</h1><p>Welcome to <strong>Local Genealogy Sources</strong>, a community-curated directory of lesser-known genealogy resources from around the world.</p><p>The purpose of this wiki is to collect useful regional and local resources that can be difficult to discover through ordinary searches.</p><p>Resources may include:</p><ul><li><p>🪦 Cemetery and burial databases</p></li><li><p>⚰️ Obituaries and memorials</p></li><li><p>📜 Birth, marriage, and death records</p></li><li><p>⛪ Church and parish records</p></li><li><p>📰 Historical newspapers</p></li><li><p>📚 Digitized books and local histories</p></li><li><p>🏛️ Archives and libraries</p></li><li><p>🗺️ Historical maps</p></li><li><p>📷 Historical photographs</p></li><li><p>👥 Population registers and censuses</p></li></ul><p>Major international genealogy platforms are generally not included unless they provide a particularly useful local collection.</p><hr><h2>Browse by region</h2><h3>Europe</h3><ul><li><p>[[Croatia]]</p></li></ul><h3>Africa</h3><p><em>No countries added yet.</em></p><h3>Asia</h3><p><em>No countries added yet.</em></p><h3>North America</h3><p><em>No countries added yet.</em></p><h3>South America</h3><p><em>No countries added yet.</em></p><h3>Oceania</h3><p><em>No countries added yet.</em></p><hr><h2>Resource categories</h2>
-Symbol | Category
--- | --
-🪦 | Cemeteries and burial records
-⚰️ | Obituaries and memorials
-📜 | Civil registration
-⛪ | Church and parish records
-📰 | Newspapers and periodicals
-📚 | Books and local histories
-🏛️ | Archives and libraries
-🗺️ | Maps and geographical records
-📷 | Photographs and images
-👥 | Census and population records
+# Croatia 🇭🇷
 
-<hr><h2>About this wiki</h2><p>The information in this wiki is provided as a research aid.</p><p>Website availability, access conditions, coverage, and pricing may change. Some resources may only be available in the language of the country or region they cover.</p><p>Please verify information found through these resources against original records whenever possible.</p><hr><h2>Contributing</h2><p>Found a useful local genealogy website?</p><p>See [[Contributing]] for instructions on how to suggest or add a resource.</p></body></html>
+Lesser-known online genealogy resources for Croatia.
+
+---
+
+## Legend
+
+🟢 Free  
+🟡 Freemium  
+🔴 Paid
+
+---
+
+## 🪦 Cemeteries
+
+- 🟢 [Nekros](#nekros)
+- 🟢 [Groblja.hr](#grobljahr)
+- 🟢 [Axiom Memento](#axiom-memento)
+
+## 📚 Libraries & Books
+
+- 🟢 [Metel Digital Library](#metel-digital-library)
+
+---
+
+# More Information
+
+## Nekros
+
+🟢 **Free**
+
+**Links**
+
+[Visit Nekros](https://www.nekros.info/en/)
+
+**Description**
+
+Nekros is a cemetery and memorial database that can be used to search for deceased individuals and burial information in Croatia and other countries in the region.
+
+**Useful for**
+
+- Cemetery searches
+- Burial locations
+- Memorial information
+- Obituaries
+- Family graves
+- Dates of death
+
+---
+
+## Groblja.hr
+
+🟢 **Free**
+
+**Links**
+
+[Visit Groblja.hr](https://groblja.hr/)
+
+**Description**
+
+A Croatian cemetery portal that provides searchable grave and burial information from participating cemetery administrations.
+
+**Useful for**
+
+- Grave searches
+- Cemetery locations
+- Burial records
+- Family plots
+- Birth and death dates
+
+**Notes**
+
+Coverage depends on the cemeteries and cemetery administrations participating in the service.
+
+---
+
+## Axiom Memento
+
+🟢 **Free**
+
+**Links**
+
+[Visit Axiom Memento](https://groblja.azurewebsites.net/)
+
+**Description**
+
+An online cemetery search system used by participating Croatian municipalities and cemetery administrations.
+
+**Useful for**
+
+- Grave searches
+- Burial locations
+- Cemetery maps
+- Deceased-person searches
+- Family graves
+
+**Notes**
+
+Coverage varies by municipality and cemetery.
+
+---
+
+## Metel Digital Library
+
+🟢 **Free**
+
+**Links**
+
+[Visit Metel Digital Library](https://library.foi.hr/lib/9999)
+
+**Description**
+
+A Croatian digital library containing digitized books, newspapers, journals, photographs, maps, manuscripts, and other historical publications.
+
+**Useful for**
+
+- Historical newspapers
+- Local-history books
+- Digitized books
+- Historical photographs
+- Maps
+- Manuscripts
+- Journals
+- Local-history research
+
+**Search tips**
+
+Try searching by:
+
+- Full name
+- Surname
+- Village or town
+- Municipality
+- Church
+- School
+- Historical place name
+
+Historical newspapers may contain:
+
+- Birth announcements
+- Marriage announcements
+- Death notices
+- Obituaries
+- Property notices
+- Court notices
+- Local news
+- Military information
+- School information
