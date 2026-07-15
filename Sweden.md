@@ -4,28 +4,36 @@ Lesser-known online genealogy resources for Sweden.
 
 ---
 
+## Legend
+
+🟢 Free  
+🟡 Freemium  
+🔴 Paid
+
+---
+
 ## 🏛️ Archives & Records
 
-* [[Riksarkivet](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#riksarkivet)](#riksarkivet)
-* [[ArkivDigital](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#arkivdigital)](#arkivdigital)
+- 🟢 [Riksarkivet](#riksarkivet)
+- 🔴 [ArkivDigital](#arkivdigital)
 
 ## 🪦 Cemeteries
 
-* [[Gravar.se](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#gravarse)](#gravarse)
-* [[SvenskaGravar](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#svenskagravar)](#svenskagravar)
+- 🟢 [Gravar.se](#gravarse)
+- 🟢 [SvenskaGravar](#svenskagravar)
 
 ## 👥 Population Registers
 
-* [[Rotemansarkivet](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#rotemansarkivet)](#rotemansarkivet)
+- 🟢 [Rotemansarkivet](#rotemansarkivet)
 
 ## 🚢 Migration
 
-* [[EmiWeb](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#emiweb)](#emiweb)
+- 🔴 [EmiWeb](#emiweb)
 
 ## 🗺️ Maps
 
-* [[Lantmäteriet Historical Maps](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#lantmateriet-historical-maps)](#lantmateriet-historical-maps)
-* [[Agrando Webbkarta](https://chatgpt.com/g/g-p-679634ad5b008191a27216b3325b9aea-elin/c/6a57a210-17c4-83eb-b1dd-9d7f7dc7ec8c#agrando-webbkarta)](#agrando-webbkarta)
+- 🟢 [Lantmäteriet Historical Maps](#lantmäteriet-historical-maps)
+- 🟢 [Agrando Webbkarta](#agrando-webbkarta)
 
 ---
 
@@ -33,11 +41,13 @@ Lesser-known online genealogy resources for Sweden.
 
 ## Riksarkivet
 
+🟢 **Free**
+
 **Links**
 
-🇸🇪 https://sok.riksarkivet.se/
+🇸🇪 [Swedish website](https://sok.riksarkivet.se/)
 
-🇬🇧 https://sok.riksarkivet.se/en/
+🇬🇧 [English website](https://sok.riksarkivet.se/en/)
 
 **Description**
 
@@ -45,30 +55,32 @@ The Swedish National Archives provide free access to millions of digitized histo
 
 **Useful for**
 
-* Birth records
-* Baptism records
-* Marriage records
-* Death records
-* Household Examination Books
-* Moving records
-* Census records
-* Probate records
-* Military records
-* Tax records
-* Estate inventories
-* Historical maps
+- Birth records
+- Baptism records
+- Marriage records
+- Death records
+- Household Examination Books
+- Moving records
+- Census records
+- Probate records
+- Military records
+- Tax records
+- Estate inventories
+- Historical maps
 
 ---
 
 ## ArkivDigital
 
+🔴 **Paid**
+
 **Links**
 
-🇸🇪 https://www.arkivdigital.se/
+🇸🇪 [Swedish website](https://www.arkivdigital.se/)
 
-🇬🇧 https://www.arkivdigital.net/
+🇬🇧 [English website](https://www.arkivdigital.net/)
 
-🔎 https://www.arkivdigital.net/registers
+🔎 [Searchable registers](https://www.arkivdigital.net/registers)
 
 **Description**
 
@@ -76,25 +88,23 @@ A commercial genealogy service with high-quality colour scans of Swedish records
 
 **Useful for**
 
-* Church books
-* Household Examination Books
-* Population registers
-* Estate inventories
-* Court records
-* Military records
-* Indexed searches
-
-**Access**
-
-💰 Subscription required.
+- Church books
+- Household Examination Books
+- Population registers
+- Estate inventories
+- Court records
+- Military records
+- Indexed searches
 
 ---
 
 ## Gravar.se
 
+🟢 **Free**
+
 **Links**
 
-https://gravar.se/
+[Visit Gravar.se](https://gravar.se/)
 
 **Description**
 
@@ -102,18 +112,20 @@ An indexed cemetery database covering participating Swedish cemeteries.
 
 **Useful for**
 
-* Locate graves
-* Birth and death dates
-* Cemetery locations
-* Family graves
+- Locating graves
+- Birth and death dates
+- Cemetery locations
+- Family graves
 
 ---
 
 ## SvenskaGravar
 
+🟢 **Free**
+
 **Links**
 
-https://www.svenskagravar.se/
+[Visit SvenskaGravar](https://www.svenskagravar.se/)
 
 **Description**
 
@@ -121,18 +133,20 @@ A second major Swedish cemetery database. Its coverage differs from Gravar.se, m
 
 **Useful for**
 
-* Burial locations
-* Grave searches
-* Cemetery maps (where available)
-* Family graves
+- Burial locations
+- Grave searches
+- Cemetery maps where available
+- Family graves
 
 ---
 
 ## Rotemansarkivet
 
+🟢 **Free**
+
 **Links**
 
-https://sok.stadsarkivet.stockholm.se/?id=4245&template=view_post
+[Visit Rotemansarkivet](https://sok.stadsarkivet.stockholm.se/?id=4245&template=view_post)
 
 **Description**
 
@@ -140,19 +154,21 @@ A population register for Stockholm covering 1878–1926, containing millions of
 
 **Useful for**
 
-* Addresses
-* Occupations
-* Household members
-* Birthplaces
-* Moves within Stockholm
+- Addresses
+- Occupations
+- Household members
+- Birthplaces
+- Moves within Stockholm
 
 ---
 
 ## EmiWeb
 
+🔴 **Paid**
+
 **Links**
 
-https://www.emiweb.se/
+[Visit EmiWeb](https://www.emiweb.se/)
 
 **Description**
 
@@ -160,45 +176,45 @@ A subscription-based migration database containing Swedish emigration and immigr
 
 **Useful for**
 
-* Emigration records
-* Passenger lists
-* Departure ports
-* Destination countries
-* Immigration records
-
-**Access**
-
-💰 Subscription required.
+- Emigration records
+- Passenger lists
+- Departure ports
+- Destination countries
+- Immigration records
 
 ---
 
 ## Lantmäteriet Historical Maps
 
+🟢 **Free**
+
 **Links**
 
-🇸🇪 https://historiskakartor.lantmateriet.se/
+🇸🇪 [Swedish map service](https://historiskakartor.lantmateriet.se/)
 
-🇬🇧 https://www.lantmateriet.se/en/maps/historical-maps/
+🇬🇧 [English information](https://www.lantmateriet.se/en/maps/historical-maps/)
 
 **Description**
 
-A free collection of over one million historical maps dating back to the 1600s.
+A free collection of historical Swedish maps dating back to the 1600s.
 
 **Useful for**
 
-* Farms
-* Villages
-* Historical property boundaries
-* Old place names
-* Survey documents
+- Farms
+- Villages
+- Historical property boundaries
+- Old place names
+- Survey documents
 
 ---
 
 ## Agrando Webbkarta
 
+🟢 **Free**
+
 **Links**
 
-https://webbkarta.agrando.se/
+[Visit Agrando Webbkarta](https://webbkarta.agrando.se/)
 
 **Description**
 
@@ -206,8 +222,8 @@ An interactive map service useful for locating Swedish farms, villages, and prop
 
 **Useful for**
 
-* Farms
-* Villages
-* Properties
-* Modern map search
-* Historical place names
+- Farms
+- Villages
+- Properties
+- Modern map searches
+- Historical place names
