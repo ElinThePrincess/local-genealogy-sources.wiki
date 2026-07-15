@@ -1,15 +1,84 @@
-<html><head></head><body><h1>Local Genealogy Sources</h1><p>Welcome to <strong>Local Genealogy Sources</strong>, a community-curated directory of lesser-known genealogy resources from around the world.</p><p>The purpose of this wiki is to collect useful regional and local resources that can be difficult to discover through ordinary searches.</p><p>Resources may include:</p><ul><li><p>🪦 Cemetery and burial databases</p></li><li><p>⚰️ Obituaries and memorials</p></li><li><p>📜 Birth, marriage, and death records</p></li><li><p>⛪ Church and parish records</p></li><li><p>📰 Historical newspapers</p></li><li><p>📚 Digitized books and local histories</p></li><li><p>🏛️ Archives and libraries</p></li><li><p>🗺️ Historical maps</p></li><li><p>📷 Historical photographs</p></li><li><p>👥 Population registers and censuses</p></li></ul><p>Major international genealogy platforms are generally not included unless they provide a particularly useful local collection.</p><hr><h2>Browse by region</h2><h3>Europe</h3><ul><li><p>[[Croatia]]</p></li></ul><h3>Africa</h3><p><em>No countries added yet.</em></p><h3>Asia</h3><p><em>No countries added yet.</em></p><h3>North America</h3><p><em>No countries added yet.</em></p><h3>South America</h3><p><em>No countries added yet.</em></p><h3>Oceania</h3><p><em>No countries added yet.</em></p><hr><h2>Resource categories</h2>
-Symbol | Category
--- | --
-🪦 | Cemeteries and burial records
-⚰️ | Obituaries and memorials
-📜 | Civil registration
-⛪ | Church and parish records
-📰 | Newspapers and periodicals
-📚 | Books and local histories
-🏛️ | Archives and libraries
-🗺️ | Maps and geographical records
-📷 | Photographs and images
-👥 | Census and population records
+# Local Genealogy Sources
 
-<hr><h2>About this wiki</h2><p>The information in this wiki is provided as a research aid.</p><p>Website availability, access conditions, coverage, and pricing may change. Some resources may only be available in the language of the country or region they cover.</p><p>Please verify information found through these resources against original records whenever possible.</p><hr><h2>Contributing</h2><p>Found a useful local genealogy website?</p><p>See [[Contributing]] for instructions on how to suggest or add a resource.</p></body></html>
+Welcome to **Local Genealogy Sources**, a community-curated directory of lesser-known genealogy resources from around the world.
+
+The purpose of this wiki is to collect useful regional and local resources that can be difficult to discover through ordinary searches.
+
+Resources may include:
+
+- 🪦 Cemetery and burial databases
+- ⚰️ Obituaries and memorials
+- 📜 Birth, marriage, and death records
+- ⛪ Church and parish records
+- 📰 Historical newspapers
+- 📚 Digitized books and local histories
+- 🏛️ Archives and libraries
+- 🗺️ Historical maps
+- 📷 Historical photographs
+- 👥 Population registers and censuses
+
+Major international genealogy platforms are generally not included unless they provide a particularly useful local collection.
+
+---
+
+## Browse by region
+
+### Europe
+
+- [[Croatia]]
+- [[Sweden]]
+
+### Africa
+
+*No countries added yet.*
+
+### Asia
+
+*No countries added yet.*
+
+### North America
+
+- [[United States]]
+
+### South America
+
+*No countries added yet.*
+
+### Oceania
+
+*No countries added yet.*
+
+---
+
+## Resource categories
+
+| Symbol | Category |
+| ------- | -------- |
+| 🪦 | Cemeteries and burial records |
+| ⚰️ | Obituaries and memorials |
+| 📜 | Civil registration |
+| ⛪ | Church and parish records |
+| 📰 | Newspapers and periodicals |
+| 📚 | Books and local histories |
+| 🏛️ | Archives and libraries |
+| 🗺️ | Maps and geographical records |
+| 📷 | Photographs and images |
+| 👥 | Census and population records |
+
+---
+
+## About this wiki
+
+The information in this wiki is provided as a research aid.
+
+Website availability, access conditions, coverage, and pricing may change. Some resources may only be available in the language of the country or region they cover.
+
+Please verify information found through these resources against original records whenever possible.
+
+---
+
+## Contributing
+
+Found a useful local genealogy website?
+
+See [[Contributing]] for instructions on how to suggest or add a resource.
